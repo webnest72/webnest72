@@ -1,16 +1,18 @@
-## Hi there 👋
+# Muhammad Arslan
+Full Stack Developer | Website Developer | SEO Expert
 
-<!--
-**webnest72/webnest72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build fast, modern websites that help local businesses get found on Google and turn visitors into customers.
 
-Here are some ideas to get you started:
+## What I do
+- WordPress websites with Elementor, custom themes and WooCommerce stores
+- Full stack web development, responsive design and website redesigns
+- Local SEO: Google Business Profile, local rankings and on-page SEO
+- Website speed, fixes and ongoing improvements
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me
+- LinkedIn: https://www.linkedin.com/in/muhammad-arslan42/
+- Fiverr: https://www.fiverr.com/webnest72
+- GitHub: https://github.com/webnest72
+
+## Open to work
+Available for freelance WordPress, WooCommerce and Local SEO projects. Reach out on LinkedIn or Fiverr.
